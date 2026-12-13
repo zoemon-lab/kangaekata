@@ -1,0 +1,27 @@
+{
+  "name": "カンガエカタ｜数学の説明・記述",
+  "short_name": "カンガエカタ",
+  "description": "「文字を使った数の性質の説明」「方法の説明」「データから判断した理由」「確率で判断」「証明」「反例」の6つの型。生徒は型の書き出しを見ながら書き、［チェック］で必要な要素（文字でおく・式・〜だから・結論 など）が入っているかを確認。自己評価",
+  "id": "/kangaekata/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#7c2d12",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
